@@ -1,0 +1,650 @@
+[
+  {
+    "id": "met-c-01",
+    "nombre": "Ramón Castilla",
+    "subtitulo": "Ruta C • Estación 1",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": true
+  },
+  {
+    "id": "met-c-02",
+    "nombre": "Tacna",
+    "subtitulo": "Ruta C • Estación 2",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-03",
+    "nombre": "Jirón de la Unión",
+    "subtitulo": "Ruta C • Estación 3",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-04",
+    "nombre": "Colmena",
+    "subtitulo": "Ruta C • Estación 4",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-05",
+    "nombre": "Central",
+    "subtitulo": "Ruta C • Estación 5",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-06",
+    "nombre": "Estadio Nacional",
+    "subtitulo": "Ruta C • Estación 6",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-07",
+    "nombre": "México",
+    "subtitulo": "Ruta C • Estación 7",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-08",
+    "nombre": "Canadá",
+    "subtitulo": "Ruta C • Estación 8",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-09",
+    "nombre": "Javier Prado",
+    "subtitulo": "Ruta C • Estación 9",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-10",
+    "nombre": "Canaval y Moreyra",
+    "subtitulo": "Ruta C • Estación 10",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-11",
+    "nombre": "Aramburú",
+    "subtitulo": "Ruta C • Estación 11",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-12",
+    "nombre": "Domingo Orué",
+    "subtitulo": "Ruta C • Estación 12",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-13",
+    "nombre": "Angamos",
+    "subtitulo": "Ruta C • Estación 13",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-14",
+    "nombre": "Ricardo Palma",
+    "subtitulo": "Ruta C • Estación 14",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-15",
+    "nombre": "Benavides",
+    "subtitulo": "Ruta C • Estación 15",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-16",
+    "nombre": "28 de Julio",
+    "subtitulo": "Ruta C • Estación 16",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-17",
+    "nombre": "Plaza de Flores",
+    "subtitulo": "Ruta C • Estación 17",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-18",
+    "nombre": "Balta",
+    "subtitulo": "Ruta C • Estación 18",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-19",
+    "nombre": "Bulevar",
+    "subtitulo": "Ruta C • Estación 19",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-20",
+    "nombre": "Unión",
+    "subtitulo": "Ruta C • Estación 20",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-21",
+    "nombre": "Escuela Militar",
+    "subtitulo": "Ruta C • Estación 21",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-22",
+    "nombre": "Terán",
+    "subtitulo": "Ruta C • Estación 22",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-23",
+    "nombre": "Rosario de Villa",
+    "subtitulo": "Ruta C • Estación 23",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": false
+  },
+  {
+    "id": "met-c-24",
+    "nombre": "Terminal Matellini",
+    "subtitulo": "Ruta C • Estación 24",
+    "servicio": "metropolitano",
+    "ruta": "Ruta C",
+    "esExtremo": true
+  },
+  {
+    "id": "met-b-01",
+    "nombre": "Chimpu Ocllo",
+    "subtitulo": "Ruta B • Estación 1",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": true
+  },
+  {
+    "id": "met-b-02",
+    "nombre": "Los Incas",
+    "subtitulo": "Ruta B • Estación 2",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-03",
+    "nombre": "Andrés Belaunde",
+    "subtitulo": "Ruta B • Estación 3",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-04",
+    "nombre": "22 de Agosto",
+    "subtitulo": "Ruta B • Estación 4",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-05",
+    "nombre": "Las Vegas",
+    "subtitulo": "Ruta B • Estación 5",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-06",
+    "nombre": "Universidad",
+    "subtitulo": "Ruta B • Estación 6",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-07",
+    "nombre": "Terminal Naranjal",
+    "subtitulo": "Ruta B • Estación 7",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-08",
+    "nombre": "Izaguirre",
+    "subtitulo": "Ruta B • Estación 8",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-09",
+    "nombre": "Pacífico",
+    "subtitulo": "Ruta B • Estación 9",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-10",
+    "nombre": "Independencia",
+    "subtitulo": "Ruta B • Estación 10",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-11",
+    "nombre": "Los Jazmines",
+    "subtitulo": "Ruta B • Estación 11",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-12",
+    "nombre": "Tomás Valle",
+    "subtitulo": "Ruta B • Estación 12",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-13",
+    "nombre": "El Milagro",
+    "subtitulo": "Ruta B • Estación 13",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-14",
+    "nombre": "Honorio Delgado",
+    "subtitulo": "Ruta B • Estación 14",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-15",
+    "nombre": "UNI",
+    "subtitulo": "Ruta B • Estación 15",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-16",
+    "nombre": "Parque del Trabajo",
+    "subtitulo": "Ruta B • Estación 16",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-17",
+    "nombre": "Caquetá",
+    "subtitulo": "Ruta B • Estación 17",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-18",
+    "nombre": "2 de Mayo",
+    "subtitulo": "Ruta B • Estación 18",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-19",
+    "nombre": "Quilca",
+    "subtitulo": "Ruta B • Estación 19",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-20",
+    "nombre": "España",
+    "subtitulo": "Ruta B • Estación 20",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": false
+  },
+  {
+    "id": "met-b-21",
+    "nombre": "Central",
+    "subtitulo": "Ruta B • Estación 21",
+    "servicio": "metropolitano",
+    "ruta": "Ruta B",
+    "esExtremo": true
+  },
+  {
+    "id": "met-e1-01",
+    "nombre": "Estación Central",
+    "subtitulo": "Expreso 1 • Estación 1",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": true
+  },
+  {
+    "id": "met-e1-02",
+    "nombre": "Estadio Nacional",
+    "subtitulo": "Expreso 1 • Estación 2",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-03",
+    "nombre": "Javier Prado",
+    "subtitulo": "Expreso 1 • Estación 3",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-04",
+    "nombre": "Canaval y Moreyra",
+    "subtitulo": "Expreso 1 • Estación 4",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-05",
+    "nombre": "Angamos",
+    "subtitulo": "Expreso 1 • Estación 5",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-06",
+    "nombre": "28 de Julio",
+    "subtitulo": "Expreso 1 • Estación 6",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-07",
+    "nombre": "Balta",
+    "subtitulo": "Expreso 1 • Estación 7",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-08",
+    "nombre": "Unión",
+    "subtitulo": "Expreso 1 • Estación 8",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-09",
+    "nombre": "Terán",
+    "subtitulo": "Expreso 1 • Estación 9",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": false
+  },
+  {
+    "id": "met-e1-10",
+    "nombre": "Terminal Matellini",
+    "subtitulo": "Expreso 1 • Estación 10",
+    "servicio": "metropolitano",
+    "ruta": "Expreso 1",
+    "esExtremo": true
+  },
+  {
+    "id": "l1-01",
+    "nombre": "Bayóvar",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": true
+  },
+  {
+    "id": "l1-02",
+    "nombre": "Santa Rosa",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-03",
+    "nombre": "San Martín",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-04",
+    "nombre": "San Carlos",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-05",
+    "nombre": "Los Postes",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-06",
+    "nombre": "Los Jardines",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-07",
+    "nombre": "Pirámide del Sol",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-08",
+    "nombre": "Caja de Agua",
+    "subtitulo": "Línea 1 • San Juan de Lurigancho",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-09",
+    "nombre": "Presbítero Maestro",
+    "subtitulo": "Línea 1 • Cercado de Lima / El Agustino",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-10",
+    "nombre": "El Ángel",
+    "subtitulo": "Línea 1 • El Agustino",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-11",
+    "nombre": "Miguel Grau",
+    "subtitulo": "Línea 1 • Cercado de Lima",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-12",
+    "nombre": "Gamarra",
+    "subtitulo": "Línea 1 • La Victoria",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-13",
+    "nombre": "Arriola",
+    "subtitulo": "Línea 1 • La Victoria",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-14",
+    "nombre": "La Cultura",
+    "subtitulo": "Línea 1 • San Borja",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-15",
+    "nombre": "San Borja Sur",
+    "subtitulo": "Línea 1 • San Borja",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-16",
+    "nombre": "Angamos",
+    "subtitulo": "Línea 1 • San Borja / Surquillo",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-17",
+    "nombre": "Cabitos",
+    "subtitulo": "Línea 1 • Santiago de Surco",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-18",
+    "nombre": "Ayacucho",
+    "subtitulo": "Línea 1 • Santiago de Surco",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-19",
+    "nombre": "Jorge Chávez",
+    "subtitulo": "Línea 1 • Santiago de Surco",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-20",
+    "nombre": "Atocongo",
+    "subtitulo": "Línea 1 • San Juan de Miraflores",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-21",
+    "nombre": "San Juan",
+    "subtitulo": "Línea 1 • San Juan de Miraflores",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-22",
+    "nombre": "María Auxiliadora",
+    "subtitulo": "Línea 1 • San Juan de Miraflores / VMT",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-23",
+    "nombre": "Villa María",
+    "subtitulo": "Línea 1 • Villa María del Triunfo",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-24",
+    "nombre": "Pumacahua",
+    "subtitulo": "Línea 1 • Villa María del Triunfo",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-25",
+    "nombre": "Parque Industrial",
+    "subtitulo": "Línea 1 • Villa El Salvador",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": false
+  },
+  {
+    "id": "l1-26",
+    "nombre": "Villa El Salvador",
+    "subtitulo": "Línea 1 • Villa El Salvador",
+    "servicio": "linea1",
+    "ruta": "Línea 1",
+    "esExtremo": true
+  }
+]
